@@ -86,7 +86,7 @@ let age = 20;         // Number
 let marks = [80, 90]; // Array
 ```
 
-1. String
+## 1. String
 A String is used to store text or characters.
 
 We can write strings using:
@@ -105,19 +105,21 @@ console.log(city);
 console.log(message);
 ```
 Output:
+
 ```bash
 John
 Kochi
 Hello World
 ```
 
-2. Number
+## 2. Number
 
 A Number is used to store numerical values.
 
 JavaScript uses the same Number data type for integers and decimal numbers.
 
 Example
+
 ```js
 let age = 25;
 let price = 99.50;
@@ -155,7 +157,7 @@ console.log(NaN);
 
 Real-world use: Age, price, marks, salary, calculations and quantities.
 
-3. BigInt
+## 3. BigInt
 
 BigInt is used to store very large integers that cannot be safely represented by the regular Number type.
 
@@ -205,7 +207,7 @@ console.log(a + b);
 
 Real-world use: Large integer calculations, identifiers and large counters.
 
-4. Boolean
+## 4. Boolean
 
 Boolean has only two possible values:
 
@@ -244,7 +246,7 @@ You are eligible
 
 Real-world use: Login status, payment status, user permissions and checking conditions.
 
-5. Undefined
+## 5. Undefined
 
 Undefined means a variable has been declared but no value has been assigned to it.
 
@@ -262,9 +264,9 @@ Output
 undefined
 ```
 
-```js
 Another example:
 
+```js
 let age = undefined;
 
 console.log(age);
@@ -293,7 +295,7 @@ undefined
 
 Real-world use: Checking whether a variable or property has been assigned a value.
 
-6. Null
+## 6. Null
 
 Null represents an intentional absence of a value.
 
@@ -313,7 +315,7 @@ Output
 null
 ```
 
-Updating Null
+### Updating Null
 
 ```bash
 let user = null;
@@ -349,7 +351,7 @@ console.log(typeof null);
 
 Note: typeof null returns "object" because of a historical JavaScript behavior. However, null is a primitive data type.
 
-7. Symbol
+## 7. Symbol
 
 Symbol is used to create unique identifiers.
 
@@ -390,7 +392,7 @@ Output
 
 Real-world use: Creating unique object property keys and avoiding accidental property name conflicts.
 
-8. Object
+## 8. Object
 
 An Object is used to store multiple values in key-value pairs.
 
@@ -450,11 +452,13 @@ Output
 
 Real-world use: User profiles, employee details, product information and database records.
 
-9. Array
+## 9. Array
 
-An Array is a special type of object used to store multiple values in an ordered collection.
-
-Arrays are created using square brackets [].
+- An Array is a special type of object used to store multiple values in an ordered collection.
+- Arrays are created using square brackets [].
+- Array indexing starts from 0.
+- Arrays can store different data types.
+- Arrays are mutable (we can modify their values).
 
 Example
 
@@ -471,7 +475,7 @@ Output
 
 ### Accessing Array Elements
 
-Array indexing starts from 0.
+Array indexing starts from 0. We can access array elements using their index.
 
 ```js
 console.log(fruits[0]); // Apple
@@ -480,6 +484,8 @@ console.log(fruits[2]); // Mango
 ```
 
 - Adding Elements
+
+Adds an element at the end.
 
 ```js
 fruits.push("Orange");
@@ -510,6 +516,105 @@ Output
 
 ```bash
 true
+```
+- Adds an element at the beginning
+
+```js
+fruits.unshift("Apple");
+
+console.log(fruits);
+```
+
+Output
+
+```bash
+["Apple", "Banana", "Mango"]
+```
+
+- Removes the first element
+
+```js
+fruits.shift();
+
+console.log(fruits);
+```
+
+Output
+
+```bash
+["Banana", "Mango"]
+```
+
+- Checks whether an element exists
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.includes("Apple"));
+```
+
+Output
+
+```bash
+true
+```
+
+- Returns the index of an element
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.indexOf("Banana"));
+```
+
+Output
+
+```bash
+1
+```
+
+- Returns a portion of an array without modifying the original array
+
+```js
+let numbers = [10, 20, 30, 40, 50];
+
+console.log(numbers.slice(1, 4));
+```
+
+Output
+
+```bash
+[20, 30, 40]
+```
+
+- Adds, removes or replaces elements in the original array
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+fruits.splice(1, 1, "Orange");
+
+console.log(fruits);
+```
+
+Output
+
+```bash
+["Apple", "Orange", "Mango"]
+```
+
+- Converts array elements into a string
+
+```js
+let fruits = ["Apple", "Banana", "Mango"];
+
+console.log(fruits.join(", "));
+```
+
+Output
+
+```bash
+Apple, Banana, Mango
 ```
 
 Real-world use: Shopping cart items, student lists, product lists and collections of data.
