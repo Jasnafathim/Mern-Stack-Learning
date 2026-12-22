@@ -2,6 +2,8 @@
 
 Node.js is a powerful, open-source JavaScript runtime environment that allows developers to run JavaScript outside the browser. It is widely used for building scalable backend applications, REST APIs, and real-time applications. With its event-driven, non-blocking architecture, Node.js helps developers build fast and efficient server-side applications.
 
+Node.js created by Ryan Dahl in 2009. Now maintained by Node.js Foundation.
+
 ## Learning roadmap
 
 Here is the order I recommend:
@@ -63,7 +65,46 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 ## Why it's important to learn
 
 - It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
-- Quick to build with: frameworks like Express make APIs simple. 
+- Quick to build with: frameworks like Express make APIs simple.
+
+ # Advantages and Disadvantages of Node.js
+
+## Advantages
+- **One language:** JavaScript can be used for both frontend and backend.
+- **Fast execution:** The V8 engine compiles JavaScript into machine code.
+- **Non-blocking I/O:** It can handle many connections efficiently.
+- **Large package ecosystem:** npm saves development time.
+- **Good for real-time apps:** It suits chat, live tracking and notifications.
+- **Cross-platform:** It runs on Windows, macOS and Linux.
+
+## Disadvantages
+- **Weak for CPU-heavy work on the main thread:** Long calculations block other requests. Worker threads can help.
+- **Asynchronous code can be harder:** Nested callbacks become messy, though `async/await` makes code cleaner.
+- **Package quality varies:** Some packages are poorly maintained or have security risks.
+- **Unhandled errors can crash the app:** Errors need careful handling.
+- **Dynamic typing:** Type mistakes may appear only while running. TypeScript helps catch them earlier.
+
+| Good for | Less suitable for |
+|---|---|
+| REST APIs | Video encoding |
+| Chat and real-time apps | Heavy image processing |
+| Streaming | Large mathematical calculations |
+
+# How Node.js Works
+
+```mermaid
+flowchart TD
+    A[JavaScript Code] --> B[Node.js Runtime]
+    B --> C[V8 Engine<br/>Runs JavaScript]
+    B --> D[libuv<br/>Event loop and async I/O]
+    D --> E[Operating System<br/>Network, files, timers]
+    E -. Task completed .-> D
+    D -. Callback .-> C
+```
+
+- **Node.js runtime:** provides the environment and APIs such as `fs` and `http`.
+- **V8:** executes your JavaScript.
+- **libuv:** manages asynchronous work using the operating system and a thread pool.
 
 ## JavaScript in the browser vs Node.js
 
