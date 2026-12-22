@@ -8,9 +8,8 @@ Here is the order I recommend:
 
 1. Node.js fundamentals
    - What is Node.js?
-   - JavaScript in the browser vs Node.js
-   - Installing Node.js
-   - Running your first program
+   - JavaScript in the browser vs Node.js   
+   - Nodejs architecture
 2. npm and package.json
    - What is npm?
    - What is package.json?
@@ -66,6 +65,10 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 - It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
 - Quick to build with: frameworks like Express make APIs simple. 
 
+## JavaScript in the browser vs Node.js
+
+Both use the same JavaScript language. The difference is the environment, which gives different tools: the browser works with web pages, while Node.js works with computer or server.
+
 |Browser JavaScript|Node.js|
 |------------------|-------|
 |Runs in the browser|Runs outside the browser|
@@ -74,9 +77,19 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 |Used for frontend development|Used for backend development|
 |Can handle the UI|Can handle server operations|
 
+## Nodejs Architecture
 
+Node.js architecture uses a single-threaded, event-driven, non-blocking I/O model built on Google Chrome's V8 engine and the C/C++ library libuv. This design lets Node.js handle thousands of concurrent network connections using minimal memory and without creating a new operating system thread for every request
 
+- Main Components
 
+   | Component | Role |
+   |---|---|
+   | V8 | Runs JavaScript code |
+   | Node.js APIs | Provide features such as `fs` and `http` |
+   | libuv | Handles asynchronous I/O |
+   | Thread pool | Runs tasks such as file operations in the background |
+   | Event loop | Runs callbacks when tasks are ready |
 
 
 
