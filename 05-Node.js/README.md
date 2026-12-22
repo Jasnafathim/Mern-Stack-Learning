@@ -65,4 +65,18 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 
 - It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
 - Quick to build with: frameworks like Express make APIs simple. 
-Microservices
+
+|Browser JavaScript|Node.js|
+|------------------|-------|
+|Runs in the browser|Runs outside the browser|
+|Can access the DOM|Has no browser DOM by default|
+|Uses the window object|Uses Node.js APIs|
+|Used for frontend development|Used for backend development|
+|Can handle the UI|Can handle server operations|
+
+
+
+
+
+
+
