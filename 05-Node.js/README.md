@@ -88,7 +88,7 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 | Chat and real-time apps | Heavy image processing |
 | Streaming | Large mathematical calculations |
 
-# How Node.js Works
+## How Node.js Works
 
 ```mermaid
 flowchart TD
