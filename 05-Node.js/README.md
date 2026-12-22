@@ -93,9 +93,9 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 ```mermaid
 flowchart TD
     A[JavaScript Code] --> B[Node.js Runtime]
-    B --> C[V8 Engine<br/>(Execute JS code)]
-    B --> D[libuv<br/><br/>(Handles Async I/O, Event Loop)]
-    D --> E[Operating System<br/>Network, files, timers]    
+    B --> C["V8 Engine<br/>(Executes JS code)"]
+    B --> D["libuv<br/>(Handles async I/O and event loop)"]
+    D --> E["Operating System<br/>(Network, files, timers)"]
 ```
 
 - **Node.js runtime:** provides the environment and APIs such as `fs` and `http`.
