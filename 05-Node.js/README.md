@@ -39,3 +39,30 @@ Here is the order I recommend:
    - Express.js
    - CRUD operations
    - Database and authentication
+
+## What is Node.js?
+
+Node.js is a runtime that lets you run JavaScript outside the browser, mainly on servers. It's built on Chrome's **V8** engine. It isn't a language or a framework.
+
+## What it's used for
+
+- REST APIs and backends
+- Real-time apps such as chat, live tracking and games
+- Streaming data and files
+- Command-line tools and build tools
+
+## Why it's popular
+
+- One language: you can use JavaScript for both frontend and backend.
+- Non-blocking I/O: it doesn't sit idle waiting for a database or file, so it can handle many connections at once.
+- npm: a huge library of ready-made packages saves development time.
+
+## When not to use it
+
+Heavy CPU work, such as video encoding or large calculations, can block the main thread and delay other requests. Use worker threads for it, or a separate service.
+
+## Why it's important to learn
+
+- It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
+- Quick to build with: frameworks like Express make APIs simple. 
+Microservices
