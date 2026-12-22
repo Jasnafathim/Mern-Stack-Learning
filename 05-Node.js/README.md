@@ -67,9 +67,7 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 - It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
 - Quick to build with: frameworks like Express make APIs simple.
 
- # Advantages and Disadvantages of Node.js
-
-## Advantages
+ ## Advantages of Node.js
 - **One language:** JavaScript can be used for both frontend and backend.
 - **Fast execution:** The V8 engine compiles JavaScript into machine code.
 - **Non-blocking I/O:** It can handle many connections efficiently.
@@ -77,7 +75,7 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 - **Good for real-time apps:** It suits chat, live tracking and notifications.
 - **Cross-platform:** It runs on Windows, macOS and Linux.
 
-## Disadvantages
+## Disadvantages of Node.js
 - **Weak for CPU-heavy work on the main thread:** Long calculations block other requests. Worker threads can help.
 - **Asynchronous code can be harder:** Nested callbacks become messy, though `async/await` makes code cleaner.
 - **Package quality varies:** Some packages are poorly maintained or have security risks.
@@ -95,11 +93,9 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 ```mermaid
 flowchart TD
     A[JavaScript Code] --> B[Node.js Runtime]
-    B --> C[V8 Engine<br/>Runs JavaScript]
-    B --> D[libuv<br/>Event loop and async I/O]
-    D --> E[Operating System<br/>Network, files, timers]
-    E -. Task completed .-> D
-    D -. Callback .-> C
+    B --> C[V8 Engine<br/>(Execute JS code)]
+    B --> D[libuv<br/><br/>(Handles Async I/O, Event Loop)]
+    D --> E[Operating System<br/>Network, files, timers]    
 ```
 
 - **Node.js runtime:** provides the environment and APIs such as `fs` and `http`.
