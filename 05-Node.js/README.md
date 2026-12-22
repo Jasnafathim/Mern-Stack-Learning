@@ -95,7 +95,8 @@ flowchart TD
     A[JavaScript Code] --> B[Node.js Runtime]
     B --> C["V8 Engine<br/>(Executes JS code)"]
     B --> D["libuv<br/>(Handles async I/O and event loop)"]
-    D --> E["Operating System<br/>(Network, files, timers)"]
+    D --> E["Operating System<br/>(Network, File System, etc)"]
+    C --> E
 ```
 
 - **Node.js runtime:** provides the environment and APIs such as `fs` and `http`.
