@@ -91,5 +91,62 @@ Node.js architecture uses a single-threaded, event-driven, non-blocking I/O mode
    | Thread pool | Runs tasks such as file operations in the background |
    | Event loop | Runs callbacks when tasks are ready |
 
+## What is npm?
+npm (Node Package Manager) is used to install and manage packages (reusable code). It is included with the Node.js installer.
 
+## What is package.json?
+`package.json` is the project's information file. It stores the name, version, scripts and required packages.
+
+```json
+{
+  "name": "my-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
+```
+
+## dependencies vs devDependencies
+
+| dependencies | devDependencies |
+|---|---|
+| Needed for the app to run | Needed only during development |
+| Example: `express` | Example: `nodemon` |
+| `npm install express` | `npm install -D nodemon` |
+
+## Common npm Commands
+
+| Command | Use |
+|---|---|
+| `npm init -y` | Create `package.json` |
+| `npm install` | Install all listed packages |
+| `npm install <name>` | Install a package |
+| `npm install -D <name>` | Install a development package |
+| `npm install -g <name>` | Install a package globally |
+| `npm uninstall <name>` | Remove a package |
+| `npm update` | Update packages within allowed versions |
+| `npm list` | Show installed packages |
+| `npm run <script>` | Run a script, e.g. `npm run dev` |
+
+## Example
+
+```bash
+npm init -y
+npm install express
+npm install -D nodemon
+```
+
+**Code explanation:** The first command creates `package.json`. The next two install Express as a dependency and nodemon as a development dependency.
+
+## package-lock.json and node_modules
+- `package-lock.json` records the exact installed versions. Upload it to GitHub.
+- `node_modules` contains the installed packages. Do not upload it; add it to `.gitignore`.
 
