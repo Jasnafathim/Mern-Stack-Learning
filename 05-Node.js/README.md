@@ -7,46 +7,46 @@ Node.js created by Ryan Dahl in 2009. Now maintained by Node.js Foundation.
 ## Learning roadmap
 
 1. Introduction to Node.js
-   1- What is Node.js?
-   2- History and evolution
-   3- Key features of Node.js
-   4- How Node.js works? (High Level)
-   5- JavaScript in the browser vs Node.js
-   6- Use cases of Node.js
-   7- Advantages and Disadvantages
+   - What is Node.js?
+   - History and evolution
+   - Key features of Node.js
+   - How Node.js works? (High Level)
+   - JavaScript in the browser vs Node.js
+   - Use cases of Node.js
+   - Advantages and Disadvantages
 2. Nodejs architecture
-   1- Architecture overview
-   2- High level architecture
-   3- components of Node.js architecture
-   4- Event-driven architecture
-   5- Non-Blocking I/O
-   6- Single threaded vs Multi threaded
-   7- Working flow of Node.js
+   - Architecture overview
+   - High level architecture
+   - components of Node.js architecture
+   - Event-driven architecture
+   - Non-Blocking I/O
+   - Single threaded vs Multi threaded
+   - Working flow of Node.js
 3. Installation and Environment setup
-   1- Prerequisites
-   2- Download and Install Node.js
-   3- Verify Installation
-   4- Running a JS file
-   5- Node.js REPL (Read-Evaluate-Print-Loop)
-   6- Useful terminal commands
-   7- Setting up a project folder
-   8- Code editor setup (VS Code)
-   9- Quick test
+   - Prerequisites
+   - Download and Install Node.js
+   - Verify Installation
+   - Running a JS file
+   - Node.js REPL (Read-Evaluate-Print-Loop)
+   - Useful terminal commands
+   - Setting up a project folder
+   - Code editor setup (VS Code)
+   - Quick test
 4. Modules in Node.js
-   1. What are modules
-   2- Types of modules in Node.js
-   3- Core modules
-   4- Local modules (user defined)
-   5- Third party modules (external)
-   6- require() function (commonJs)
-   7- modules.exports and exports
-   8- ES modules(import/export) [modern approach]
-   9- CommonJs vs Es modules
-   10- Key points
+   - What are modules
+   - Types of modules in Node.js
+   - Core modules
+   - Local modules (user defined)
+   - Third party modules (external)
+   - require() function (commonJs)
+   - modules.exports and exports
+   - ES modules(import/export) [modern approach]
+   - CommonJs vs Es modules
+   - Key points
 5. NPM (Node Package Manager)
-   1. What is NPM
-   2. Features of NPM
-   3. package.json file
+   - What is NPM
+   - Features of NPM
+   - package.json file
    4. Installing packages
    5. Dependencies vs DevDependencies
    6. package-lock.json
