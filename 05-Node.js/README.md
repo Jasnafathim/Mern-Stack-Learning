@@ -6,34 +6,129 @@ Node.js created by Ryan Dahl in 2009. Now maintained by Node.js Foundation.
 
 ## Learning roadmap
 
-Here is the order I recommend:
+1. Introduction to Node.js
+   1- What is Node.js?
+   2- History and evolution
+   3- Key features of Node.js
+   4- How Node.js works? (High Level)
+   5- JavaScript in the browser vs Node.js
+   6- Use cases of Node.js
+   7- Advantages and Disadvantages
+2. Nodejs architecture
+   1- Architecture overview
+   2- High level architecture
+   3- components of Node.js architecture
+   4- Event-driven architecture
+   5- Non-Blocking I/O
+   6- Single threaded vs Multi threaded
+   7- Working flow of Node.js
+3. Installation and Environment setup
+   1- Prerequisites
+   2- Download and Install Node.js
+   3- Verify Installation
+   4- Running a JS file
+   5- Node.js REPL (Read-Evaluate-Print-Loop)
+   6- Useful terminal commands
+   7- Setting up a project folder
+   8- Code editor setup (VS Code)
+   9- Quick test
+4. Modules in Node.js
+   1. What are modules
+   2- Types of modules in Node.js
+   3- Core modules
+   4- Local modules (user defined)
+   5- Third party modules (external)
+   6- require() function (commonJs)
+   7- modules.exports and exports
+   8- ES modules(import/export) [modern approach]
+   9- CommonJs vs Es modules
+   10- Key points
+5. NPM (Node Package Manager)
+   1. What is NPM
+   2. Features of NPM
+   3. package.json file
+   4. Installing packages
+   5. Dependencies vs DevDependencies
+   6. package-lock.json
+   7. Useful NPM commands
+   8. NPM scripts
+   9. NPM Registry
+6. Build-in modules in Node.js
+   1. What are build-in modules
+   2. List of common built-in modules
+   3. fs module (file system)
+   4. Path module
+   5. OS module
+   6. HTTP modules
+   7. events module (EventEmitter)
+   8. Summary and important points   
+7. Asynchronous programming in Node.js
+   1. Synchronous vs Asynchronous
+   2. Callbacks in Node.js
+   3. Callback Hell
+   4. Promises in Node.js
+   5. async/await
+   6. Error handling in Asynchronous code
+   7. Multiple asynchronous operations- practical example
+   8. Summary and key points
+8. Event loop in Node.js
+   1. What is event loop
+   2. Why event loop is needed
+   3. Components of event loop
+   4. Event loop working flow
+   5. Call stack
+   6. Callback queue (Macrotask queue)
+   7. Microtask queue
+   8. Execution order example
+   9. setTimeout vs setImmediate
+   10. process.nextTick() vs Promise.then()
+   11. Key points
+9. File systems (fs) and streams in Node.js
+    1. File system module (fs)
+    2. Types of file operation
+    3. Reading a file
+    4. Writing to a file
+    5. Appending to a file
+    6. Deleting and renaming a file
+    7. Working with directories
+    8. Streams in Node.js
+    9. Read and write using streams- example
+    10. Key points
+10. Creating HTTP servers in Node.js
+    1. Introduction to HTTP in Node.js
+    2. Basic HTTP servers
+    3. Request and response object
+    4. HTTP methods
+    5. Reading URL and query parameters
+    6. Sending different response types
+    7. Simple API Server- Example
+    8. Testing with browser and postman
+    9. Key points
+    
 
-1. Node.js fundamentals
-   - What is Node.js?
-   - JavaScript in the browser vs Node.js   
-   - Nodejs architecture
-2. npm and package.json
+   - 
+6. npm and package.json
    - What is npm?
    - What is package.json?
    - Installing packages
    - Dependencies and devDependencies
-3. Node.js Modules
+7. Node.js Modules
    - Built-in modules
    - Custom modules
    - CommonJS (require)
    - ES Modules (import)
-4. Event Loop
+8. Event Loop
    - Synchronous vs asynchronous
    - Callbacks
    - Promises
    - async/await
    - Event loop introduction
-5. Localhost and Ports
+9. Localhost and Ports
    - What is localhost?
    - What is an IP address?
    - What is a port?
    - Creating a local server
-6. Backend development
+10. Backend development
    - HTTP and HTTPS
    - Request and response
    - REST APIs
