@@ -43,7 +43,7 @@ Here is the order I recommend:
 
 ## What is Node.js?
 
-Node.js is a runtime that lets you run JavaScript outside the browser, mainly on servers. It's built on Chrome's **V8** engine. It isn't a language or a framework.
+Node.js is a runtime that lets you run JavaScript outside the browser, mainly on servers. It's built on Chrome's **V8** engine. It isn't a language or a framework. It is used to build scalable, high performance server-side applications.
 
 ## What it's used for
 
@@ -67,7 +67,40 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 - It's widely used for backend and full-stack jobs, for example in the MERN stack (MongoDB, Express, React, Node).
 - Quick to build with: frameworks like Express make APIs simple.
 
- ## Advantages of Node.js
+## How Node.js Works
+
+```mermaid
+flowchart TD
+    A[JavaScript Code] --> B[Node.js Runtime]
+    B --> C["V8 Engine<br/>(Executes JS code)"]
+    B --> D["libuv<br/>(Handles async I/O and event loop)"]
+    D --> E["Operating System<br/>(Network, File System, etc)"]
+    C --> E
+```
+
+## Key features of Node.js
+
+1. JavaScript runtime- Run JS outside browser.
+2. Open source- Free to use and large community.
+3. Event driven- Handles multiple requests efficiently.
+4. Non-blocking I/O- Performs I/O operations.
+5. Single threaded- Uses event loop for concurrency.
+6. Cross platform- Works on windows, macOS, Linux.
+7. Rich ecosystem- Large number of packages(NPM)
+   
+## JavaScript in the browser vs Node.js
+
+Both use the same JavaScript language. The difference is the environment, which gives different tools: the browser works with web pages, while Node.js works with computer or server.
+
+|Browser JavaScript|Node.js|
+|------------------|-------|
+|Runs in the browser|Runs outside the browser|
+|Can access the DOM|Has no browser DOM by default|
+|Uses the window object|Uses Node.js APIs|
+|Used for frontend development|Used for backend development|
+|Can handle the UI|Can handle server operations|
+
+## Advantages of Node.js
 - **One language:** JavaScript can be used for both frontend and backend.
 - **Fast execution:** The V8 engine compiles JavaScript into machine code.
 - **Non-blocking I/O:** It can handle many connections efficiently.
@@ -87,33 +120,6 @@ Heavy CPU work, such as video encoding or large calculations, can block the main
 | REST APIs | Video encoding |
 | Chat and real-time apps | Heavy image processing |
 | Streaming | Large mathematical calculations |
-
-## How Node.js Works
-
-```mermaid
-flowchart TD
-    A[JavaScript Code] --> B[Node.js Runtime]
-    B --> C["V8 Engine<br/>(Executes JS code)"]
-    B --> D["libuv<br/>(Handles async I/O and event loop)"]
-    D --> E["Operating System<br/>(Network, File System, etc)"]
-    C --> E
-```
-
-- **Node.js runtime:** provides the environment and APIs such as `fs` and `http`.
-- **V8:** executes your JavaScript.
-- **libuv:** manages asynchronous work using the operating system and a thread pool.
-
-## JavaScript in the browser vs Node.js
-
-Both use the same JavaScript language. The difference is the environment, which gives different tools: the browser works with web pages, while Node.js works with computer or server.
-
-|Browser JavaScript|Node.js|
-|------------------|-------|
-|Runs in the browser|Runs outside the browser|
-|Can access the DOM|Has no browser DOM by default|
-|Uses the window object|Uses Node.js APIs|
-|Used for frontend development|Used for backend development|
-|Can handle the UI|Can handle server operations|
 
 ## Nodejs Architecture
 
