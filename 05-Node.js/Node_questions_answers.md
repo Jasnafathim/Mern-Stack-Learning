@@ -121,6 +121,10 @@ package-lock.json records the exact versions of installed packages and their dep
 | `npm run dev` | Runs the dev script |
 | `npm -v` | Checks npm version |
 
+[⬆ Back to question](#q10)
+
+---
+
 ### <a id="a11"></a>11. What is a Callback?
 A callback is a function passed as an argument that is executed after a task completes. Node follows the error-first pattern `(err, result)`.
 
@@ -417,5 +421,3 @@ console.log("End");
 
 ---
 
-
-| `npm cache clean --force` | Clears npm cache |
