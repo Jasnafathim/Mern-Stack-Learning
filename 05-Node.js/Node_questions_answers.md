@@ -31,7 +31,7 @@
 | 27 | <a id="q27"></a>[HTTP Methods - GET, POST, PUT, DELETE?](#a27) |
 | 28 | <a id="q28"></a>[How to parse query parameters?](#a28) |
 | 29 | <a id="q29"></a>[How to send JSON response?](#a29) |
-| 30 | <a id="q30"></a>[What is Synchronous vs Asynchronous in Node.js?](#a10) |
+| 30 | <a id="q30"></a>[What is Synchronous vs Asynchronous in Node.js?](#a30) |
 ---
 
 ### <a id="a1"></a>1. What is Node.js?
