@@ -93,6 +93,15 @@ The main goal of this repository is to understand Express.js from the basics to 
     - Use Logging
     - Security Best Practices
 
+11. REST APIs and Postman
+    - What is REST API?
+    - HTTP Methods in REST API
+    - User Account Actions – API Endpoints
+    - What is Postman?
+    - Postman Examples
+    - REST API Principles
+    - Additional HTTP Methods
+
 Learning step by step, practicing consistently, and growing as a Backend Developer!
 
 If you find this repository useful, feel free to explore the code examples.
