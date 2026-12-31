@@ -101,5 +101,3 @@ If you find this repository useful, feel free to explore the code examples.
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/jasnafathim/)
 - [![Medium](https://img.shields.io/badge/Medium-black?style=flat&logo=medium)](https://medium.com/@jasnafathim/)
 - [![GitHub](https://img.shields.io/badge/GitHub-black?style=flat&logo=github)](https://github.com/Jasnafathim/)
-
-Want me to adjust point 10 to match what you actually covered, like if you stopped at Middleware or went till MongoDB?
